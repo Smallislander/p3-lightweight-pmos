@@ -1,0 +1,25 @@
+{
+  "name": "openclaw-writes-automation",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "daily-brief": "tsx automation/Daily_brief/run.ts",
+    "cron:daily-brief": "tsx cron/daily_brief.ts",
+    "db:apply-master": "tsx scripts/db/apply_master_schema.ts",
+    "playwright:smoke": "tsx agent/tests/playwright_smoke.ts",
+    "tokens:track": "tsx scripts/token_usage_tracker.ts"
+  },
+  "dependencies": {
+    "better-sqlite3": "^12.6.2",
+    "cron": "^3.1.6",
+    "googleapis": "^134.0.0",
+    "node-fetch": "^3.3.2",
+    "playwright": "^1.58.2"
+  },
+  "devDependencies": {
+    "@types/node": "^25.3.3",
+    "tsx": "^4.7.0",
+    "typescript": "^5.6.3"
+  }
+}
