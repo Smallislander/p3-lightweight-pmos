@@ -5,6 +5,26 @@ A build is "accepted" only if all **must-pass** items are true.
 
 ---
 
+## Current Status Snapshot (2026-03-07, Pre-Build)
+
+This checklist is now pre-filled for current state.
+Legend: ✅ done | 🟡 partially done | ⬜ not started
+
+- 1) Core Workflow Completeness: ⬜ not started
+- 2) Speed-to-Value: ⬜ not started
+- 3) Build-Fit / Maintainability: 🟡 partly planned (architecture intent set, not implemented)
+- 4) Founder Burden Constraint: 🟡 process defined, execution evidence pending
+- 5) Campaignability Gate: 🟡 narrative direction defined, message pack not drafted
+- 6) POC Metrics Instrumentation: ⬜ not started
+- 7) Scope Discipline: ✅ defined in planning docs
+- 8) Risk Controls: 🟡 failure triggers defined; privacy/IP sanity check pending
+
+Current ship readiness: **No-Go (expected pre-build)**.
+
+Immediate next step: execute Phase A Days 1–3 from `p3_fast_ship_30_day_plan.md`.
+
+---
+
 ## 1) Core Workflow Completeness (Must-Pass)
 
 - [ ] User can create a tenant/request record in under 2 minutes.
