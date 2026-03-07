@@ -1,0 +1,176 @@
+# Old West Gold — Source Taxonomy
+
+## Purpose
+Map source types to specific research questions so data collection stays disciplined, comparable, and low-noise.
+
+Use this taxonomy to avoid random browsing. Every source pull should answer a specific question.
+
+---
+
+## Evidence Layers
+
+1. **Top-down signal**
+   - What is changing in this sector?
+   - Where is pressure (margin, labor, churn, service quality, regulation, customer expectations)?
+
+2. **Bottom-up pain**
+   - What are operators repeatedly complaining about?
+   - Which workflows break most often in day-to-day operations?
+
+3. **Buyer/market reality**
+   - Who pays today?
+   - What tools are already bought?
+   - Where are incumbents weak/unloved?
+
+4. **Validation-ready signal**
+   - Can this wedge be tested quickly with real users?
+   - Is there an obvious pilot path and measurable ROI?
+
+---
+
+## Source Type Matrix
+
+## A) Top-Down Signal Sources
+
+### Source types
+- Industry reports (consulting firms, trade associations)
+- Trade publications
+- Earnings-call commentary (public comps where relevant)
+- Labor/operations trend articles
+- Sector benchmark reports
+
+### Best for answering
+- Which workflows are under structural pressure?
+- Where budget pressure is likely to exist
+- Which operational functions are changing fastest
+
+### Output format
+- `Sector pressure signals` (3–7 bullets)
+- `Workflow zones under stress` (3–5 zones)
+- `Early pain hypotheses` (3–5 hypotheses)
+
+### Notes
+Use for directional context only. Do not treat as proof of day-to-day pain.
+
+---
+
+## B) Bottom-Up Pain Sources
+
+### Source types
+- Reddit threads/subreddits by operator role
+- Niche forums and trade communities
+- YouTube comments on operator workflow/tool videos
+- Review-site complaint text (G2/Capterra/App store)
+- Job postings (for implicit pain via responsibilities)
+
+### Best for answering
+- What do operators hate enough to discuss publicly?
+- What is still manual/spreadsheet/email/text-driven?
+- Which recurring failures create emotional heat?
+
+### Output format
+- `Pain cluster name`
+- `Who feels it`
+- `Failure mode`
+- `Frequency hints`
+- `Current workaround`
+- `Direct quote/snippet`
+
+### Notes
+Prioritize repeated complaints from different sources over one loud anecdote.
+
+---
+
+## C) Buyer/Market Reality Sources
+
+### Source types
+- Competitor websites and pricing pages
+- Feature/plan comparison pages
+- Review-site rating distribution and complaint clusters
+- Directory listings of service providers/SMBs
+- Tool stack mentions in forums and job posts
+
+### Best for answering
+- Is the buyer already paying for adjacent solutions?
+- Where incumbents are weak (usability, pricing, coverage, support)
+- Whether a narrow wedge can enter without replacing the entire stack
+
+### Output format
+- `Buyer role + budget owner`
+- `Current spend pattern`
+- `Incumbent weakness map`
+- `Wedge entry angle`
+
+### Notes
+If incumbents are deeply loved and pain is low-intensity, downgrade quickly.
+
+---
+
+## D) Validation-Ready Sources
+
+### Source types
+- Short operator interviews
+- Cold outreach responses
+- Pilot-interest conversations
+- Lightweight landing page tests
+- Concierge/manual trial feedback
+
+### Best for answering
+- Will buyers engage now (not someday)?
+- Is value understood quickly?
+- Can pilot success be measured in 1–2 metrics?
+
+### Output format
+- `Interest level`
+- `Objection pattern`
+- `Pilot feasibility`
+- `ROI metric candidates`
+
+### Notes
+This layer is for post-framework execution; include only lightweight early checks until phase transition is approved.
+
+---
+
+## Confidence Labels (Required)
+Every major claim gets a confidence tag:
+
+- **H (High):** repeated across 3+ independent sources including at least 1 bottom-up source
+- **M (Medium):** seen in 2 sources or repeatedly in one high-signal source
+- **L (Low):** single-source or speculative pattern
+
+Use confidence labels to avoid false certainty.
+
+---
+
+## Minimum Source Mix per Sector Scan (Guardrail)
+Before ranking wedges in a sector, collect at minimum:
+
+- 2 top-down sources
+- 6 bottom-up pain artifacts (threads/reviews/posts)
+- 3 buyer/market reality artifacts (pricing, competitor, or stack signal)
+
+If the minimum mix is not met, mark sector scan as **incomplete**.
+
+---
+
+## Fast Rejection Triggers
+Reject or deprioritize source trails when:
+
+- complaints are generic and not workflow-specific
+- pain is real but infrequent
+- buyer ownership remains unclear after reasonable effort
+- no budget signal exists despite strong pain narratives
+- issue appears to require full system replacement from day one
+
+---
+
+## Deliverable Contract (per sector)
+A sector pass is “taxonomy-compliant” when it outputs:
+
+1. Pressure signals
+2. Pain clusters (with quotes/snippets)
+3. Buyer + budget owner map
+4. Incumbent weakness map
+5. 3–7 wedge hypotheses with confidence labels
+
+This keeps the research pipeline consistent and comparable across sectors.
