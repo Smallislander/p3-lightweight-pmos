@@ -1,0 +1,8 @@
+* { box-sizing: border-box; }
+body { font-family: Arial, sans-serif; margin: 0; padding: 20px; }
+a { color: #0a58ca; text-decoration: none; }
+a:hover { text-decoration: underline; }
+nav { display: flex; gap: 12px; margin-bottom: 16px; flex-wrap: wrap; }
+.card { border: 1px solid #ddd; border-radius: 8px; padding: 12px; margin-bottom: 12px; }
+.grid { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); }
+.small { color: #555; font-size: 0.9rem; }

@@ -1,0 +1,143 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+enum UserRole {
+  owner
+  assistant
+}
+
+enum IssueType {
+  maintenance
+  billing
+  lease
+  other
+}
+
+enum RequestPriority {
+  low
+  medium
+  high
+}
+
+enum RequestStatus {
+  open
+  in_progress
+  waiting
+  closed
+}
+
+enum RequestEventType {
+  created
+  priority_changed
+  owner_changed
+  status_changed
+  note_added
+}
+
+model User {
+  id        String   @id @default(cuid())
+  email     String   @unique
+  name      String
+  role      UserRole
+  createdAt DateTime @default(now())
+
+  properties     Property[]
+  ownedRequests  Request[]       @relation("RequestOwner")
+  requestEvents  RequestEvent[]
+  weeklyDigests  WeeklyDigestSnapshot[]
+  metricEvents   MetricEvent[]
+}
+
+model Property {
+  id        String   @id @default(cuid())
+  userId    String
+  name      String
+  address   String
+  createdAt DateTime @default(now())
+
+  user  User   @relation(fields: [userId], references: [id])
+  units Unit[]
+}
+
+model Unit {
+  id         String   @id @default(cuid())
+  propertyId String
+  unitLabel  String
+  createdAt  DateTime @default(now())
+
+  property  Property  @relation(fields: [propertyId], references: [id])
+  tenants   Tenant[]
+  requests  Request[]
+}
+
+model Tenant {
+  id        String   @id @default(cuid())
+  unitId    String
+  fullName  String
+  email     String?
+  phone     String?
+  createdAt DateTime @default(now())
+
+  unit     Unit      @relation(fields: [unitId], references: [id])
+  requests Request[]
+}
+
+model Request {
+  id          String          @id @default(cuid())
+  unitId       String
+  tenantId     String?
+  title        String
+  description  String
+  issueType    IssueType
+  priority     RequestPriority @default(medium)
+  status       RequestStatus   @default(open)
+  ownerUserId  String
+  createdAt    DateTime       @default(now())
+  updatedAt    DateTime       @updatedAt
+  closedAt     DateTime?
+  dueAt        DateTime?
+
+  unit      Unit          @relation(fields: [unitId], references: [id])
+  tenant    Tenant?       @relation(fields: [tenantId], references: [id])
+  owner     User          @relation("RequestOwner", fields: [ownerUserId], references: [id])
+  events    RequestEvent[]
+}
+
+model RequestEvent {
+  id             String           @id @default(cuid())
+  requestId      String
+  actorUserId    String?
+  eventType      RequestEventType
+  eventPayloadJson String
+  createdAt      DateTime         @default(now())
+
+  request Request @relation(fields: [requestId], references: [id])
+  actor   User?   @relation(fields: [actorUserId], references: [id])
+}
+
+model WeeklyDigestSnapshot {
+  id             String   @id @default(cuid())
+  userId         String
+  unresolvedCount Int
+  overdueCount    Int
+  agingBucketJson String
+  generatedAt    DateTime @default(now())
+
+  user User @relation(fields: [userId], references: [id])
+}
+
+model MetricEvent {
+  id        String   @id @default(cuid())
+  userId    String?
+  eventName String
+  payloadJson String
+  createdAt DateTime @default(now())
+
+  user User? @relation(fields: [userId], references: [id])
+}
