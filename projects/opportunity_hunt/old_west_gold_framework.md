@@ -486,7 +486,120 @@ The next concrete outputs from this framework should be:
 
 ---
 
-## 17. Closing Position
+## 17. What Product Classes the AI-Build Stack Can Realistically Execute
+
+A critical strategic constraint is not just which market is attractive, but which product classes can be built competently with the available AI-assisted development stack.
+
+The stack under consideration includes tools such as:
+- Cursor
+- Windsurf
+- Codex-style coding environments
+- prompt-to-app builders such as Loveable and similar products
+- OpenClaw-based orchestration, research, and multi-agent workflows
+
+The intended moat is not raw coding novelty. The intended moat is:
+- better market selection
+- stronger research and source synthesis
+- faster opportunity identification
+- disciplined workflow/product design
+
+That means the best products to target are those where:
+- market insight is hard,
+- buyer pain is real,
+- but the software itself is of moderate complexity rather than deeply exotic complexity.
+
+### 17.1 Strong-fit product classes
+These are the product categories most likely to be executed well without requiring a high-level coder from day one:
+
+- workflow SaaS
+- admin automation tools
+- coordination layers
+- lead-response and follow-up systems
+- quoting and scheduling systems
+- dispatch and exception management tools
+- intake and triage products
+- lightweight operational dashboards
+- vertical copilots for narrow workflows
+- wrapper products around existing APIs or communication flows
+- research-to-action products that turn information into operational decisions
+
+These categories work well because the product value usually comes from:
+- workflow design
+- task orchestration
+- state transitions
+- automation logic
+- communication and coordination reduction
+- embedding into repetitive operational pain
+
+They do **not** usually require frontier systems engineering to be valuable.
+
+### 17.2 Product features likely achievable at MVP level
+Within the right product class, the current AI-build stack should be able to support creation of MVPs that include:
+
+- authentication
+- user roles
+- CRUD data models
+- dashboards and reporting
+- forms and workflows
+- task/state tracking
+- notifications
+- email/SMS integrations
+- calendar integrations
+- basic billing flows
+- API integrations
+- lightweight AI-assisted features
+- file upload and document handling at moderate complexity
+- basic multi-tenant SaaS patterns
+- browser-assisted workflow automation where useful
+
+This is enough to build many real businesses if the wedge is well chosen.
+
+### 17.3 Medium-risk but still plausible product classes
+These categories may still be feasible, but need more caution, stronger review, or more engineering discipline:
+
+- more complex operations platforms
+- products with meaningful asynchronous workflow complexity
+- heavier integrations across multiple systems
+- more advanced multi-role coordination systems
+- richer mobile-adjacent products
+- products that depend on nuanced edge-case-heavy operational logic
+
+These are possible, but the risk of hidden complexity rises significantly.
+
+### 17.4 Weak-fit or dangerous product classes
+These categories are poor first targets for an AI-assisted, non-elite-coder-first approach:
+
+- security-critical infrastructure products
+- highly regulated systems of record
+- deeply complex real-time collaborative software
+- advanced developer tools and infrastructure products
+- low-latency or performance-sensitive systems
+- products with heavy distributed systems requirements
+- platforms where correctness failures create severe trust or legal risk
+
+These can still be explored later, but they should not be treated as low-drag first attacks.
+
+### 17.5 Strategic implication
+The right question is not:
+
+> What apps can AI build?
+
+The better question is:
+
+> Which valuable businesses can be built from strong market insight plus moderate-complexity software?
+
+That framing is central to this framework.
+
+The strongest opportunities for this setup are likely to look like:
+- moderate software complexity
+- ugly but important workflow pain
+- obvious buyer
+- measurable ROI
+- ability to begin narrow and expand later
+
+In other words, the software should be buildable enough that the real edge can come from research quality and wedge selection.
+
+## 18. Closing Position
 
 This framework is intentionally pragmatic.
 
@@ -495,7 +608,8 @@ It assumes that good opportunities are usually found where:
 - the operators are tired,
 - the buyer has a budget,
 - the market is reachable,
-- and the first product can be narrow.
+- the first product can be narrow,
+- and the software complexity is moderate enough to be executed well with AI-assisted tooling.
 
 That is the terrain most worth exploring first.
 
