@@ -30,6 +30,21 @@ Do not begin deep live collection until phase transition is confirmed.
 
 ---
 
+## Hard Kill Criteria (Apply Early, Not Late)
+Default action is **kill/deprioritize** if any one criterion is true after first-pass evidence review:
+
+1. **Buyer is not concretely identifiable** (can’t name role, budget owner, and acquisition path).
+2. **Pain is not recurring/high-friction** (infrequent annoyance, not workflow failure).
+3. **ROI cannot be made measurable in 30–60 days**.
+4. **Current workaround is “good enough” for target buyer segment**.
+5. **MVP requires broad platform build or heavy integrations** to deliver value.
+6. **Willingness-to-pay signal is weak/absent** after bottom-up checks.
+7. **Compliance/procurement drag is too high for fast-cashflow goal**.
+
+Override only when there is a strong, explicit counter-signal documented in the evidence pack.
+
+---
+
 ## Step 1 — Sector Pass Setup
 For each target sector:
 - define 3–5 workflow zones from sector map
@@ -177,6 +192,33 @@ Per sector execution cycle:
 5. Synthesize
 
 Then move to next sector. Avoid mixing unfinished cycles across sectors.
+
+---
+
+## Token Budget Guardrails (Live Collection)
+Use budget as a forcing function for focus and kill discipline.
+
+### Suggested budget envelope
+- **Phase 2 total (initial live collection): 250k–450k tokens**
+- **Per sector cap (first pass): 70k–120k tokens**
+- **Per wedge investigation cap (before kill/pursue): 12k–25k tokens**
+- **Finalist deepening reserve: 40k–90k tokens**
+
+### Spend cadence
+- **Sprint 1 (discovery sweep):** ~35% of budget
+- **Sprint 2 (falsification + narrowing):** ~40% of budget
+- **Sprint 3 (finalist strengthening):** ~25% of budget
+
+### Budget stop-rules
+- Pause any wedge that hits 60% of its cap without improving confidence.
+- Auto-kill any wedge that reaches cap with unresolved buyer/ROI ambiguity.
+- Do not exceed sector cap unless at least one wedge is already shortlist-grade.
+
+### Minimum evidence before extra spend
+Before increasing spend on a wedge, require all three:
+1. clear buyer role and reachable channel,
+2. measurable ROI metric with plausible baseline,
+3. at least one bottom-up signal of willingness-to-pay.
 
 ---
 
