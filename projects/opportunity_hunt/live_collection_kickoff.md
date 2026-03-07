@@ -1,7 +1,7 @@
 # Old West Gold — Live Collection Kickoff (Phase 2)
 
 ## Objective
-Launch live collection with strict kill discipline and budget guardrails to produce a shortlist of 1–2 high-confidence wedges.
+Launch live collection with a **signal-first (white-paper-led)** approach, strict kill discipline, and budget guardrails to produce a shortlist of 1–2 high-confidence wedges.
 
 ## Agreed Constraints
 - Fast-cashflow SaaS opportunities only
@@ -25,10 +25,11 @@ Launch live collection with strict kill discipline and budget guardrails to prod
 Goal: Generate candidate set + early kills.
 
 Per sector:
-1. Collect minimum viable evidence pack
-2. Create pain worksheet rows
-3. Produce 3–5 wedge candidates
-4. Apply hard kill criteria immediately
+1. Capture disruption signals first (min 3 top-down sources, 2 consulting white papers)
+2. Reverse-map disruption into workflow pain hypotheses
+3. Falsify via bottom-up artifacts and create pain worksheet rows
+4. Produce 3–5 wedge candidates
+5. Apply hard kill criteria immediately
 
 Output target:
 - 9–15 raw wedges total

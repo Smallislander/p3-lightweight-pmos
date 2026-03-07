@@ -7,22 +7,27 @@ Use this taxonomy to avoid random browsing. Every source pull should answer a sp
 
 ---
 
-## Evidence Layers
+## Evidence Layers (Signal-First)
 
-1. **Top-down signal**
-   - What is changing in this sector?
+1. **Top-down disruption signal (primary ideation driver)**
+   - What is changing structurally in this sector?
+   - Which workflows are likely to be disrupted in the next 12–36 months?
    - Where is pressure (margin, labor, churn, service quality, regulation, customer expectations)?
 
-2. **Bottom-up pain**
-   - What are operators repeatedly complaining about?
-   - Which workflows break most often in day-to-day operations?
+2. **Reverse-mapped pain hypotheses**
+   - If this disruption is true, which specific operator pains should intensify?
+   - Which role feels the pain first, and how?
 
-3. **Buyer/market reality**
+3. **Bottom-up pain falsification (mandatory)**
+   - Do operators actually report this pain now?
+   - Is this pain frequent enough to justify buying behavior?
+
+4. **Buyer/market reality**
    - Who pays today?
    - What tools are already bought?
    - Where are incumbents weak/unloved?
 
-4. **Validation-ready signal**
+5. **Validation-ready signal**
    - Can this wedge be tested quickly with real users?
    - Is there an obvious pilot path and measurable ROI?
 
@@ -33,7 +38,8 @@ Use this taxonomy to avoid random browsing. Every source pull should answer a sp
 ## A) Top-Down Signal Sources
 
 ### Source types
-- Industry reports (consulting firms, trade associations)
+- **Consulting firm white papers and flagship reports** (McKinsey, Bain, BCG, Deloitte, Accenture, Gartner, etc.)
+- Industry reports (trade associations)
 - Trade publications
 - Earnings-call commentary (public comps where relevant)
 - Labor/operations trend articles
@@ -50,7 +56,8 @@ Use this taxonomy to avoid random browsing. Every source pull should answer a sp
 - `Early pain hypotheses` (3–5 hypotheses)
 
 ### Notes
-Use for directional context only. Do not treat as proof of day-to-day pain.
+This layer is the **primary ideation engine**. Generate hypotheses from disruption signals first, then validate/falsify downstream.
+Do not treat top-down sources alone as proof of day-to-day pain.
 
 ---
 
@@ -170,7 +177,7 @@ Use confidence labels to avoid false certainty.
 ## Minimum Source Mix per Sector Scan (Guardrail)
 Before ranking wedges in a sector, collect at minimum:
 
-- 2 top-down sources
+- 3 top-down disruption sources, including **at least 2 consulting-firm white papers/reports**
 - 6 bottom-up pain artifacts (threads/reviews/posts)
 - 3 buyer/market reality artifacts (pricing, competitor, or stack signal)
 

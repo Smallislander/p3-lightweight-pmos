@@ -20,13 +20,14 @@ Do not begin deep live collection until phase transition is confirmed.
 ## End-to-End Flow
 
 1. Sector pass setup
-2. Source collection (taxonomy-guided)
-3. Pain normalization (worksheet)
-4. Pain triage + clustering
-5. Wedge generation (template)
-6. Score + kill pass
-7. Shortlist synthesis
-8. Review handoff
+2. Disruption signal capture (taxonomy-guided, white-paper first)
+3. Reverse pain hypothesis mapping
+4. Bottom-up falsification + pain normalization (worksheet)
+5. Pain triage + clustering
+6. Wedge generation (template)
+7. Score + kill pass
+8. Shortlist synthesis
+9. Review handoff
 
 ---
 
@@ -55,52 +56,65 @@ For each target sector:
 
 ---
 
-## Step 2 — Source Collection (Guided, Not Random)
-Collect evidence according to taxonomy guardrails:
-- minimum 2 top-down artifacts
-- minimum 6 bottom-up artifacts
-- minimum 3 buyer/market artifacts
+## Step 2 — Disruption Signal Capture (Guided, Not Random)
+Collect top-down disruption evidence according to taxonomy guardrails:
+- minimum 3 top-down artifacts
+- at least 2 must be consulting-firm white papers/reports
 
 Annotate each artifact with:
 - source type
 - date
-- workflow zone
-- claim(s) supported
+- workflow zone(s) affected
+- disruption claim(s)
+- expected time horizon (0–12 / 12–24 / 24–36 months)
 - confidence hint (H/M/L)
 
-**Output:** sector evidence pack.
+**Output:** sector disruption map + candidate disruption hypotheses.
 
 ---
 
-## Step 3 — Pain Normalization
-Convert evidence into `pain_mining_worksheet` records.
+## Step 3 — Reverse Pain Hypothesis Mapping
+Translate disruption claims into testable operator pain hypotheses.
 
 Rules:
-- one row = one distinct recurring pain
-- include at least one source snippet
-- define one measurable ROI candidate per pain
-- no speculative rows without evidence
+- one hypothesis = one workflow failure prediction
+- name the first role likely to feel it
+- define one measurable ROI candidate per hypothesis
+- no vague trend statements without workflow impact
 
-**Output:** pain inventory for sector.
+**Output:** reverse-mapped hypothesis set for sector.
 
 ---
 
-## Step 4 — Pain Triage + Clustering
-Group pain records by workflow failure pattern.
+## Step 4 — Bottom-Up Falsification + Pain Normalization
+Use bottom-up sources to verify/falsify reverse hypotheses, then normalize confirmed pain into `pain_mining_worksheet` rows.
 
 Promote only promotion-ready records:
 - concrete workflow failure
-- source-backed
+- repeated bottom-up signal
 - ROI metric candidate present
 - buyer ownership at least partial
 
-Deprioritize vague/non-operational pain.
+Deprioritize or kill vague/non-operational pain.
+
+**Output:** validated pain inventory + falsification notes.
+
+---
+
+## Step 5 — Pain Triage + Clustering
+Group validated pain records by workflow failure pattern.
+
+Promote only records that are:
+- operationally concrete,
+- repeat-validated from bottom-up signals,
+- tied to a plausible ROI metric,
+- linked to a clear buyer role.
 
 **Output:** ranked pain clusters with confidence labels.
 
 ---
 
-## Step 5 — Wedge Generation
+## Step 6 — Wedge Generation
 For top pain clusters, create candidate wedges using `candidate_wedge_template`.
 
 Constraints:
@@ -113,7 +127,7 @@ Constraints:
 
 ---
 
-## Step 6 — Score + Kill Pass
+## Step 7 — Score + Kill Pass
 Apply `old_west_gold_scorecard` to each candidate.
 
 Default actions:
@@ -131,7 +145,7 @@ Recommended thresholds (directional):
 
 ---
 
-## Step 7 — Shortlist Synthesis
+## Step 8 — Shortlist Synthesis
 Build cross-sector shortlist.
 
 For each shortlisted wedge include:
@@ -153,7 +167,7 @@ Also include:
 
 ---
 
-## Step 8 — Review Handoff
+## Step 9 — Review Handoff
 Produce concise handoff package for decision:
 - top wedges (ranked)
 - kill log
