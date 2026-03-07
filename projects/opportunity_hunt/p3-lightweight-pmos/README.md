@@ -21,6 +21,21 @@ npm run dev
 
 Open http://localhost:3000
 
+## Day 4+ additions
+- Acceptance scenario fixtures: `prisma/fixtures/acceptance-scenarios.ts`
+- Seed script: `prisma/seed.ts`
+- Smoke tests (Node test runner + tsx): `tests/smoke/api-smoke.test.ts`
+
+### Run seed data
+```bash
+npm run seed
+```
+
+### Run smoke tests
+```bash
+npm run test:smoke
+```
+
 ## Included in this scaffold
 - Data model + initial SQL migration for:
   - User, Property, Unit, Tenant, Request, RequestEvent, WeeklyDigestSnapshot
