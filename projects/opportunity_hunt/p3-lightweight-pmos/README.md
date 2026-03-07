@@ -5,7 +5,9 @@ Minimal, runnable scaffold for the MVP one-pager + Day 2/3 spec.
 ## Stack
 - Next.js (App Router, fullstack)
 - Prisma ORM
-- SQLite (single file, low setup)
+- SQLite semantics
+  - local/dev: SQLite file
+  - production target: Turso/libSQL (serverless SQLite)
 
 ## Quick start
 ```bash
@@ -53,4 +55,6 @@ Open http://localhost:3000
 ## Notes
 - Auth is intentionally stubbed (email lookup + dev token) for speed.
 - Sort logic is basic and should be tightened in Day 4 (true overdue-first ordering).
+- This scaffold uses local SQLite for development speed.
+- For Vercel production, use an external DB target (recommended: Turso/libSQL), not a local SQLite file.
 - This is scaffold-only, not production hardening.
