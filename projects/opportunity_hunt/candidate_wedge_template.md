@@ -67,6 +67,8 @@ If ROI cannot be explained simply, downgrade candidate.
 ## 6) Build + Delivery Fit
 
 - **AI-build fit:** Strong / Medium / Weak
+- **Tool track-record fit:** Strong / Medium / Weak
+- **Best-fit build path:** Codex / Cursor / Windsurf / Loveable / Bolt / Hybrid
 - **Why:**
 - **Technical risk hotspots:**
 - **Integration needs at MVP:** none / light / moderate / heavy
@@ -82,9 +84,21 @@ If ROI cannot be explained simply, downgrade candidate.
 - **Pricing anchor signal:**
 - **Why now signal:**
 
+## 8) Campaignability + GTM Fit
+
+- **Core campaign hook (1 line):**
+- **Before/after message clarity:** High / Medium / Low
+- **Best early channel:** outbound / content / niche communities / directory-led / paid
+- **Campaign proof asset needed:** case calc / mini-demo / benchmark / checklist / other
+- **GTM friction level:** low / medium / high
+
 ---
 
-## 8) Risks + Kill Flags
+## 9) Risks + Kill Flags
+
+---
+
+## 9) Risks + Kill Flags
 
 ### Key risks
 - 
@@ -103,7 +117,7 @@ If 2+ kill flags are checked, default recommendation is **deprioritize/kill** un
 
 ---
 
-## 9) Scorecard Snapshot
+## 10) Scorecard Snapshot
 Fill from `old_west_gold_scorecard.md`:
 
 - Pain intensity:
@@ -118,13 +132,15 @@ Fill from `old_west_gold_scorecard.md`:
 - Incumbent weakness:
 - Distribution simplicity:
 - AI-build fit:
+- Tool track-record fit:
+- Marketing campaign fit:
 
 - **Total score:**
 - **Confidence level (H/M/L):**
 
 ---
 
-## 10) Recommendation
+## 11) Recommendation
 
 - **Verdict:** Pursue / Monitor / Deprioritize / Kill
 - **Reason (3 bullets max):**

@@ -104,6 +104,8 @@ Apply `old_west_gold_scorecard` to each candidate.
 Default actions:
 - kill weak/fuzzy candidates early
 - keep only candidates with clear buyer + measurable ROI + build fit
+- require acceptable tool track-record fit (build stack realism)
+- require acceptable campaign fit (clear marketable before/after story)
 
 Recommended thresholds (directional):
 - 50+: strong pursue
@@ -122,6 +124,8 @@ For each shortlisted wedge include:
 - problem intensity/frequency
 - ROI story
 - MVP boundary
+- tool track-record fit (which build path is most realistic)
+- campaignability (hook + channel fit)
 - top 2 risks
 - why now
 - confidence level

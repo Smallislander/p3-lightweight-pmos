@@ -131,6 +131,31 @@ This layer is for post-framework execution; include only lightweight early check
 
 ---
 
+## E) Build-Path + Campaignability Sources
+
+### Source types
+- Public build case studies from AI-assisted tools (where available)
+- Founder build logs / launch writeups for similar products
+- Template/gallery examples from rapid-app tools
+- Ad libraries / landing pages for adjacent products
+- Cold-email and outbound pattern examples in the same niche
+
+### Best for answering
+- Which product classes are repeatedly shippable with our tool stack?
+- What level of complexity tends to break these build paths?
+- Can the wedge be explained in campaign language with strong before/after clarity?
+
+### Output format
+- `Likely best-fit build path` (Codex/Cursor/Windsurf/Loveable/Bolt/Hybrid)
+- `Tool track-record confidence` (H/M/L)
+- `Campaign hook candidates` (2–4)
+- `Channel fit hypothesis` (outbound/content/community/paid)
+
+### Notes
+Do not treat vendor demos as proof. Prefer independent examples and shipped outcomes.
+
+---
+
 ## Confidence Labels (Required)
 Every major claim gets a confidence tag:
 
@@ -172,5 +197,7 @@ A sector pass is “taxonomy-compliant” when it outputs:
 3. Buyer + budget owner map
 4. Incumbent weakness map
 5. 3–7 wedge hypotheses with confidence labels
+6. likely build-path fit + tool track-record confidence
+7. campaign hook + channel fit hypotheses
 
 This keeps the research pipeline consistent and comparable across sectors.

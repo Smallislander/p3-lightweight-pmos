@@ -192,6 +192,36 @@ Look for:
 
 ---
 
+### M. Tool Track-Record Fit
+**Question:** Do available build tools have a demonstrated pattern of shipping this product type well?
+
+Current constraint set (examples):
+- Codex / Cursor / Windsurf (engineering acceleration)
+- Loveable / Bolt (rapid app prototyping)
+- Antigravity and related orchestration paths
+
+Look for:
+- known examples/patterns of similar products shipped by these tool classes
+- low need for deep bespoke infra from day one
+- ability to iterate quickly with AI-assisted workflows
+
+**High score signals:** product class aligns with what these tools repeatedly produce well.
+
+---
+
+### N. Marketing Campaign Fit
+**Question:** Does this wedge lend itself to low-friction, clear-message marketing campaigns?
+
+Look for:
+- painful before/after narrative
+- obvious niche targeting
+- easy-to-demonstrate ROI in ad/campaign copy
+- clear hook for outbound/content-led demand
+
+**High score signals:** fast, specific campaigns are plausible without long education cycles.
+
+---
+
 ## 3. Optional Weighted Bias
 
 If needed, the following categories should be treated as more important than the others:
@@ -241,6 +271,8 @@ Use the following structure when evaluating candidates:
 | Incumbent weakness |  |  |
 | Distribution simplicity |  |  |
 | AI-build fit |  |  |
+| Tool track-record fit |  |  |
+| Marketing campaign fit |  |  |
 | **Total** |  |  |
 
 ---
@@ -276,6 +308,8 @@ Use the following structure when evaluating candidates:
 - Incumbent weakness:
 - Distribution simplicity:
 - AI-build fit:
+- Tool track-record fit:
+- Marketing campaign fit:
 
 **Verdict:**
 - pursue
