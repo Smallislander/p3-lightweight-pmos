@@ -164,6 +164,66 @@ const BRAVE_QUERIES = [
   }
 ];
 
+const SECTION_FRESHNESS: Record<string, "pd" | "pw" | "pm"> = {
+  "Markets": "pd",
+  "Macro & Policy": "pw",
+  "Geopolitics": "pw",
+  "Tech & Business": "pd",
+  "NBA Pulse": "pd",
+  "Prediction & Betting Markets": "pw"
+};
+
+const DENY_DOMAIN_SNIPPETS = [
+  "wikipedia.org",
+  "msn.com",
+  "investopedia.com",
+  "pinterest.com",
+  "quora.com",
+  "reddit.com"
+];
+
+const PREFERRED_DOMAIN_SNIPPETS = [
+  "reuters.com",
+  "bloomberg.com",
+  "ft.com",
+  "wsj.com",
+  "cnbc.com",
+  "federalreserve.gov",
+  "treasury.gov",
+  "nba.com",
+  "espn.com"
+];
+
+function scoreResult(result: SectionEntry) {
+  let score = 0;
+  const lowerUrl = result.source.toLowerCase();
+  const lowerTitle = result.title.toLowerCase();
+  const lowerSummary = result.summary.toLowerCase();
+
+  if (!result.summary || result.summary.length < 30 || lowerSummary.includes("cannot provide a description")) {
+    score -= 4;
+  }
+
+  if (DENY_DOMAIN_SNIPPETS.some((d) => lowerUrl.includes(d))) {
+    score -= 4;
+  }
+
+  if (PREFERRED_DOMAIN_SNIPPETS.some((d) => lowerUrl.includes(d))) {
+    score += 3;
+  }
+
+  if (lowerTitle.includes("live") || lowerTitle.includes("latest") || lowerSummary.includes("latest")) {
+    score += 1;
+  }
+
+  return score;
+}
+
+function pickBestEntry(entries: SectionEntry[]) {
+  if (!entries.length) return null;
+  return [...entries].sort((a, b) => scoreResult(b) - scoreResult(a))[0];
+}
+
 async function collectSections(context: RunContext): Promise<SectionData[]> {
   const sections: SectionData[] = [];
 
@@ -171,22 +231,31 @@ async function collectSections(context: RunContext): Promise<SectionData[]> {
     const entries: SectionEntry[] = [];
     for (const query of block.queries) {
       try {
+        const freshness = SECTION_FRESHNESS[block.section] ?? "pw";
         const result = await withToolLogging(context, {
           toolName: "brave_search_api",
-          requestPayload: { query, limit: 3 },
-          responseSerializer: (records) => records.slice(0, 1),
-          fn: () => braveSearch(query, 3)
+          requestPayload: { query, limit: 5, freshness },
+          responseSerializer: (records) => records.slice(0, 3),
+          fn: () => braveSearch(query, 5, { freshness })
         });
 
         if (result.length === 0) {
           continue;
         }
-        const top = result[0];
-        entries.push({
-          title: top.title ?? query,
-          summary: top.description ?? `No summary available for ${query}.`,
-          source: top.url
-        });
+
+        const candidates: SectionEntry[] = result.map((item) => ({
+          title: item.title ?? query,
+          summary: item.description ?? `No summary available for ${query}.`,
+          source: item.url
+        }));
+
+        const best = pickBestEntry(candidates);
+        if (!best || scoreResult(best) < -2) {
+          appendLog(`Low-signal query skipped (${query})`);
+          continue;
+        }
+
+        entries.push(best);
       } catch (error) {
         appendLog(`Brave query failed (${query}): ${error instanceof Error ? error.message : String(error)}`);
       }
