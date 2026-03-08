@@ -26,8 +26,8 @@ Open http://localhost:3000
 - Seed script: `prisma/seed.ts`
 - Smoke tests (Node test runner + tsx): `tests/smoke/api-smoke.test.ts`
 
-## P3 acceptance checklist (updated 2026-03-07)
-- [x] Negative-path smoke coverage for invalid payloads, unknown request IDs, bad status transitions, and missing auth.
+## P3 acceptance checklist (updated 2026-03-07, verified with smoke+build)
+- [x] Negative-path smoke coverage for invalid payloads, unknown request IDs, bad status transitions, missing auth, and owner/session mismatch on request create.
 - [x] Weekly digest generate output parity with preview aging buckets.
 - [x] Strict default request ordering: overdue desc -> priority desc -> updated_at desc.
 - [x] Minimal POC auth/session guard on non-auth API endpoints using Bearer `dev-session-<userId>`.

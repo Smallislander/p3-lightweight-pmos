@@ -319,6 +319,7 @@ test('request ordering + digest preview/generate parity + instrumentation smoke'
 
 test('negative-path smoke: invalid payloads, unknown request IDs, bad transitions, and auth guard', async () => {
   const owner = await signupAndLogin('owner+negative@example.com', 'Owner Negative', 'owner');
+  const assistant = await signupAndLogin('assistant+negative@example.com', 'Assistant Negative', 'assistant');
 
   const unauthenticatedListRes = await requestsGet(new Request('http://local/api/requests', { method: 'GET' }));
   assert.equal(unauthenticatedListRes.status, 401);
@@ -349,6 +350,18 @@ test('negative-path smoke: invalid payloads, unknown request IDs, bad transition
     })
   );
   assert.equal(invalidCreateRes.status, 400);
+
+  const spoofedOwnerCreateRes = await requestsPost(
+    authedRequest('http://local/api/requests', 'POST', owner.token, {
+      unitId: unit.id,
+      title: 'Spoofed owner should fail',
+      description: 'Attempt to create request for another user',
+      issueType: 'maintenance',
+      priority: 'medium',
+      ownerUserId: assistant.id
+    })
+  );
+  assert.equal(spoofedOwnerCreateRes.status, 401);
 
   const knownReq = await json(
     await requestsPost(

@@ -1,6 +1,6 @@
 import { z } from 'zod';
 import { db } from '@/src/lib/db';
-import { badRequest, created, ok } from '@/src/lib/http';
+import { badRequest, created, ok, unauthorized } from '@/src/lib/http';
 import { trackEvent } from '@/src/lib/events';
 import { requireSession } from '@/src/lib/auth';
 import { sortRequestsDefault } from '@/src/lib/requests';
@@ -48,6 +48,10 @@ export async function POST(req: Request) {
   if (!parsed.success) return badRequest(parsed.error.message);
 
   const data = parsed.data;
+  if (data.ownerUserId !== session.userId) {
+    return unauthorized('ownerUserId must match the active session');
+  }
+
   const createdRequest = await db.request.create({
     data: {
       ...data,
