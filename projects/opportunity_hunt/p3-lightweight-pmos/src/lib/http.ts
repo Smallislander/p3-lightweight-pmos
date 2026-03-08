@@ -9,3 +9,7 @@ export function created(data: unknown) {
 export function badRequest(message: string) {
   return Response.json({ error: message }, { status: 400 });
 }
+
+export function unauthorized(message = 'Unauthorized') {
+  return Response.json({ error: message }, { status: 401 });
+}

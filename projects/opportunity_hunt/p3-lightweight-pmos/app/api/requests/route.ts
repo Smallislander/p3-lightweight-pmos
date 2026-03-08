@@ -2,6 +2,8 @@ import { z } from 'zod';
 import { db } from '@/src/lib/db';
 import { badRequest, created, ok } from '@/src/lib/http';
 import { trackEvent } from '@/src/lib/events';
+import { requireSession } from '@/src/lib/auth';
+import { sortRequestsDefault } from '@/src/lib/requests';
 
 const createSchema = z.object({
   unitId: z.string(),
@@ -15,6 +17,9 @@ const createSchema = z.object({
 });
 
 export async function GET(req: Request) {
+  const session = await requireSession(req);
+  if (!session.ok) return session.response;
+
   const { searchParams } = new URL(req.url);
   const status = searchParams.get('status') as 'open' | 'in_progress' | 'waiting' | 'closed' | null;
   const priority = searchParams.get('priority') as 'low' | 'medium' | 'high' | null;
@@ -29,13 +34,16 @@ export async function GET(req: Request) {
       ...(propertyId ? { unit: { propertyId } } : {})
     },
     include: { unit: true, owner: true },
-    orderBy: [{ dueAt: 'asc' }, { priority: 'desc' }, { updatedAt: 'desc' }]
+    orderBy: { updatedAt: 'desc' }
   });
 
-  return ok(requests);
+  return ok(sortRequestsDefault(requests));
 }
 
 export async function POST(req: Request) {
+  const session = await requireSession(req);
+  if (!session.ok) return session.response;
+
   const parsed = createSchema.safeParse(await req.json());
   if (!parsed.success) return badRequest(parsed.error.message);
 

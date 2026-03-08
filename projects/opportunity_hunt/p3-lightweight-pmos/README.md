@@ -26,6 +26,13 @@ Open http://localhost:3000
 - Seed script: `prisma/seed.ts`
 - Smoke tests (Node test runner + tsx): `tests/smoke/api-smoke.test.ts`
 
+## P3 acceptance checklist (updated 2026-03-07)
+- [x] Negative-path smoke coverage for invalid payloads, unknown request IDs, bad status transitions, and missing auth.
+- [x] Weekly digest generate output parity with preview aging buckets.
+- [x] Strict default request ordering: overdue desc -> priority desc -> updated_at desc.
+- [x] Minimal POC auth/session guard on non-auth API endpoints using Bearer `dev-session-<userId>`.
+- [ ] Production-grade authn/authz and role-based access controls (explicitly out of scope for this sprint).
+
 ### Run seed data
 ```bash
 npm run seed
@@ -68,8 +75,7 @@ npm run test:smoke
   - plus manual tracking endpoint supports week1/week2 return events.
 
 ## Notes
-- Auth is intentionally stubbed (email lookup + dev token) for speed.
-- Sort logic is basic and should be tightened in Day 4 (true overdue-first ordering).
+- Auth is intentionally lightweight for POC speed (Bearer `dev-session-<userId>` with DB user existence check).
 - This scaffold uses local SQLite for development speed.
 - For Vercel production, use an external DB target (recommended: Turso/libSQL), not a local SQLite file.
 - This is scaffold-only, not production hardening.
